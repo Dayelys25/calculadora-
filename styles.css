@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap'); 
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); /* Degradado futurista */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente moderna */
+    color: #e0e0e0;
+    overflow: hidden; /* Oculta barras de desplazamiento si las hubiera */
+}
+
+.calculator {
+    border: none; /* Sin borde tradicional */
+    border-radius: 20px; /* Bordes más suaves y modernos */
+    padding: 20px;
+    width: 320px; /* Un poco más ancha */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), /* Sombra más pronunciada para profundidad */
+                0 0 60px rgba(100, 255, 255, 0.3); /* Resplandor futurista */
+    background: linear-gradient(145deg, #2a2a2e, #1a1a1e); /* Degradado oscuro y elegante */
+    backdrop-filter: blur(10px); /* Efecto de desenfoque detrás del elemento */
+    -webkit-backdrop-filter: blur(10px); /* Compatibilidad Safari */
+    animation: fadeIn 1s ease-out; /* Animación de entrada */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.calculator-screen-container {
+    width: 100%;
+    height: 90px; /* Altura para las dos líneas */
+    background-color: #0f0f12; 
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: inset 0 0 15px rgba(0, 255, 192, 0.4);
+    padding: 10px 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Alinear contenido al fondo */
+    align-items: flex-end; /* Alinear contenido a la derecha */
+}
+
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px; /* Espacio entre botones */
+}
+
+.calculator-keys button {
+    height: 65px; /* Botones ligeramente más grandes */
+    font-size: 1.8rem; /* Fuente más grande en los botones */
+    border: none;
+    border-radius: 12px; /* Bordes redondeados para los botones */
+    cursor: pointer;
+    background-color: #3a3a3e; /* Fondo de botón predeterminado oscuro */
+    color: #e0e0e0; /* Color de texto claro */
+    transition: all 0.2s ease-in-out; /* Transición suave para todos los estados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra sutil para profundidad */
+}
+
+/* Efectos hover futuristas */
+.calculator-keys button:hover {
+    transform: translateY(-3px); /* Ligero efecto 3D al pasar el ratón */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(100, 255, 255, 0.3); /* Resplandor al pasar el ratón */
+}
+.calculator-keys button:active {
+    transform: translateY(0); /* Vuelve a la posición normal al hacer clic */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos de botones específicos */
+.operator {
+    background: linear-gradient(135deg, #007bff, #00c6ff); /* Degradado azul vibrante */
+    color: white;
+    font-weight: bold;
+}
+
+.operator:hover {
+    background: linear-gradient(135deg, #0056b3, #0099e0);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(0, 200, 255, 0.6);
+}
+
+.equal-sign {
+    background: linear-gradient(135deg, #28a745, #20c997); /* Degradado verde */
+    color: white;
+    font-weight: bold;
+    grid-column: span 2; /* Ocupa dos columnas */
+}
+
+.equal-sign:hover {
+    background: linear-gradient(135deg, #218838, #17a2b8);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(50, 255, 150, 0.6);
+}
+
+.all-clear {
+    background: linear-gradient(135deg, #dc3545, #ff4d4d); /* Degradado rojo */
+    color: white;
+    font-weight: bold;
+}
+
+.all-clear:hover {
+    background: linear-gradient(135deg, #c82333, #e60000);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(255, 80, 80, 0.6);
+}
+
+.decimal {
+    background-color: #3a3a3e;
+    color: #00ffc0; /* Mismo color que la pantalla para el decimal */
+    font-weight: bold;
+}
+
+.decimal:hover {
+    background-color: #4a4a4e;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(0, 255, 192, 0.3);
+}
+
+
